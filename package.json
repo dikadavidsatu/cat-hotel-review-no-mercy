@@ -1,0 +1,1 @@
+{"description":"One original one-line cat hotel review, at most 159 characters, for make.fun's \"Cat Hotel Review: One Line, No Mercy\" bounty.","license":"MIT","name":"cat-hotel-review-no-mercy","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
